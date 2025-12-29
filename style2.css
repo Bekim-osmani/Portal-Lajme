@@ -1,0 +1,101 @@
+body {
+  background: url('hero.jpg') no-repeat center center/cover;
+ 
+  background-attachment: fixed; /* Background-i mbetet në vend */
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  
+   
+  
+}
+
+
+
+
+
+
+
+
+
+
+.glass-navbar {
+  background: rgb(139, 14, 14);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 246, 246, 0.1);
+  top: 40px;
+  
+}
+
+
+
+ .glass-link {
+  position: relative;
+  overflow: hidden;
+   color: #ffffff !important;
+}
+
+.glass-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;              /* Fillon nga e djathta */
+  height: 2px;
+  width: 0%;
+  background-color: red; /* Ngjyra e vijës */
+  transition: width 0.5s ease;
+}
+
+.glass-link:hover::after {
+  width: 100%;           /* Zgjatet nga e djathta në të majtë */
+}
+
+
+.dropdown-menu-dark {
+  background: rgba(214, 14, 14, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+/* Neon button */
+.btn-outline-light {
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+  background: #ff0000;
+  border-color: #ff0000;
+  box-shadow: 0 0 15px rgba(255,0,0,0.6);
+}
+
+.article-content p {
+  font-size: 1.05rem;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+/* Glass Sidebar */
+.sidebar-glass {
+  background: rgba(255,255,255,0.65);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 40px rgb(24, 22, 22);
+  border: 1px solid rgba(255,255,255,0.4);
+}
+
+/* News cards hover */
+.news-card {
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+
+.news-card:hover {
+  transform: translateX(5px);
+}
+
+/* Ad style */
+.ad-box {
+  background: linear-gradient(135deg, #f7f7f7, #ffffff);
+  border: 1px dashed rgba(0,0,0,0.1);
+}
+
